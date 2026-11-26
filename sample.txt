@@ -1,0 +1,8 @@
+Welcome to the Python Text-to-Speech system!
+This project supports multiple speech engines:
+1. Windows SAPI for 100% offline speech synthesis.
+2. Google Text-to-Speech for versatile multilingual speech.
+3. Microsoft Edge Neural TTS for ultra-realistic human voices.
+
+You can convert any text string or entire text files directly into WAV or MP3 audio files.
+Enjoy your audio listening experience!

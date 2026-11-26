@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+*.db
+data/
+
+*.mp3
+*.wav
+
+# System / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
