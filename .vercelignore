@@ -1,10 +1,10 @@
-*.py
+server.py
+main.py
 tts/
 Procfile
 run.bat
 run_web.bat
 sample.txt
-requirements.txt
 venv/
 data/
 *.db
